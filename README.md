@@ -1,1 +1,1 @@
-# benim_sozluk_uygulamam
+Bu proje, Python ve Tkinter kullanılarak geliştirilmiş, otomatik kelime eşleştirme özelliğine sahip bir masaüstü uygulamasıdır. Kullanıcı sol menüden bir kelime seçtiğinde, sağ menü anlık olarak karşılığını gösterir.
